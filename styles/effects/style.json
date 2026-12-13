@@ -1,0 +1,22 @@
+{
+  "id": "effects",
+  "name": "3D-эффекты",
+  "cat": "fx",
+  "order": 12,
+  "starter": false,
+  "version": "2.0",
+  "desc": "30 объёмных 3D-эффектов на видео с камеры — каждый эффект можно выбрать отдельно или собрать в набор.",
+  "apps": [
+    "Antigravity",
+    "Claude"
+  ],
+  "phrase": "Добавь на это видео 3D-эффекты",
+  "zip": "styles/effects/style.zip",
+  "zipBytes": 8683,
+  "zipSha256": "ea9b8f9885939ff0d437c9789506ac29ea8a13c0cd67672d12739f54c6d5c307",
+  "poster": "styles/effects/reel.jpg",
+  "posterSha256": "e10b9059bf66d7fbfcdb7e4735d577991880bf5b0e8133dfadc324a2f44196b3",
+  "video": "styles/effects/reel.mp4",
+  "videoBytes": 939104,
+  "videoSha256": "1cfe487d87abd43a1b62e590d59a8de6517187c4ab9930c1d0a39f9b619c2e1a"
+}

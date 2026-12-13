@@ -1,0 +1,23 @@
+{
+  "id": "oranzh",
+  "name": "Cobalt",
+  "cat": "camera",
+  "order": 2,
+  "starter": true,
+  "version": "2.0",
+  "desc": "Яркие синие плашки по слову под подбородком, лесенки, белые карточки с цифрами и вспышки.",
+  "apps": [
+    "Antigravity",
+    "Claude",
+    "Codex"
+  ],
+  "phrase": "Смонтируй это видео в стиле Cobalt",
+  "zip": "styles/oranzh/style.zip",
+  "zipBytes": 1577093,
+  "zipSha256": "776895bca11c83810885d3b50ecebf95296144da86d248c4165e6c4df6c5ea3f",
+  "poster": "styles/oranzh/reel.jpg",
+  "posterSha256": "593e600292afaa295b6c3978bde3c274ed0415757ce6582b4780f31fc16d3a1e",
+  "video": "styles/oranzh/reel.mp4",
+  "videoBytes": 585283,
+  "videoSha256": "ee96a6c45cc66a2d82073f3cf32072c3772f76d5cdeac2893be35457a712cde8"
+}

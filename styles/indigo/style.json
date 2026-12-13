@@ -1,0 +1,23 @@
+{
+  "id": "indigo",
+  "name": "Индиго",
+  "cat": "camera",
+  "order": 4,
+  "starter": false,
+  "version": "2.0",
+  "desc": "Экспертный стиль: жирная строка + курсив, наклонная синяя плашка и чистые схемы.",
+  "apps": [
+    "Antigravity",
+    "Claude",
+    "Codex"
+  ],
+  "phrase": "Смонтируй это видео в стиле Индиго",
+  "zip": "styles/indigo/style.zip",
+  "zipBytes": 13303,
+  "zipSha256": "b1cda26aac908b2d3f9302f2f1c2bf550e2d7fcfa8546be335e9731c130351e5",
+  "poster": "styles/indigo/reel.jpg",
+  "posterSha256": "cb63a11970c8bcda17d00b0edb56c7ef87136b31a9c0646350d54bfd73adefb9",
+  "video": "styles/indigo/reel.mp4",
+  "videoBytes": 516887,
+  "videoSha256": "00f3b9147e1ee90521c9c039780aeb9c707e1b9c0b93113df61df948206d8fe8"
+}

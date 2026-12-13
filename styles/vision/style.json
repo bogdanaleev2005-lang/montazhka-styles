@@ -1,0 +1,23 @@
+{
+  "id": "vision",
+  "name": "Vision",
+  "cat": "voice",
+  "order": 9,
+  "starter": false,
+  "version": "2.0",
+  "desc": "Тёмная пространственная 3D-графика в стиле Apple без рамок под любой закадровый голос.",
+  "apps": [
+    "Antigravity",
+    "Claude",
+    "Codex"
+  ],
+  "phrase": "Собери ролик из этой озвучки в стиле Vision",
+  "zip": "styles/vision/style.zip",
+  "zipBytes": 5270819,
+  "zipSha256": "876b189630e0a49db23d77cd5ecea51751c14c940b57965a8cb332b7a964cfb1",
+  "poster": "styles/vision/reel.jpg",
+  "posterSha256": "9cfb15c237eb6de329bc132751c7ee041441fc6d88dc5a70ec73f3d955a4199d",
+  "video": "styles/vision/reel.mp4",
+  "videoBytes": 463521,
+  "videoSha256": "020bfe8631b37063079199b90242cacdc6ff0a9ac26c89ff7144c5a8507bee2c"
+}

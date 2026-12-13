@@ -1,0 +1,22 @@
+{
+  "id": "whiteboard",
+  "name": "Whiteboard",
+  "cat": "camera",
+  "order": 7,
+  "starter": false,
+  "version": "2.0",
+  "desc": "Сверху в реальном времени рисуется маркерная доска под ваши слова, снизу вы в кадре.",
+  "apps": [
+    "Antigravity",
+    "Claude"
+  ],
+  "phrase": "Смонтируй это видео в стиле Whiteboard",
+  "zip": "styles/whiteboard/style.zip",
+  "zipBytes": 474305,
+  "zipSha256": "0dfd37d2543096f171f9c9f62d112d9823b2d7d9e83314f214283bdf6d97e17b",
+  "poster": "styles/whiteboard/reel.jpg",
+  "posterSha256": "d073da2369c4d3c7f6e5679b209589e0bee7b4974b4de15f3cf0932def19c03a",
+  "video": "styles/whiteboard/reel.mp4",
+  "videoBytes": 551296,
+  "videoSha256": "e961a3aa821058b0dd33af03e97514f29539511be7b333cecf7f301dc911d6f5"
+}

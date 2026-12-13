@@ -1,0 +1,22 @@
+{
+  "id": "mint",
+  "name": "Мятный неон",
+  "cat": "camera",
+  "order": 6,
+  "starter": false,
+  "version": "2.0",
+  "desc": "Неоново-зелёные карточки каруселью и наглядные продукты прямо перед спикером.",
+  "apps": [
+    "Antigravity",
+    "Claude"
+  ],
+  "phrase": "Смонтируй это видео в стиле Мятный неон",
+  "zip": "styles/mint/style.zip",
+  "zipBytes": 5792,
+  "zipSha256": "f95405469891cc0635ee5d020654f01baf676c39da83804ab2d5475d7ebf1c1b",
+  "poster": "styles/mint/reel.jpg",
+  "posterSha256": "882627c9a51a495948b9e01de03316410f4f42d5780496d0652104f703d2c77f",
+  "video": "styles/mint/reel.mp4",
+  "videoBytes": 809173,
+  "videoSha256": "3a4e5b942de2036474e2918b566d45f4596e79dfe2db56527202af9b41481e14"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ohra",
+  "name": "Охра",
+  "cat": "voice",
+  "order": 10,
+  "starter": false,
+  "version": "2.0",
+  "desc": "Тёплый бумажный фон, живые пиктограммы рисуются заново под каждую мысль, сильно экономит лимит.",
+  "apps": [
+    "Antigravity",
+    "Claude",
+    "Codex"
+  ],
+  "phrase": "Собери ролик из этой озвучки в стиле Охра",
+  "zip": "styles/ohra/style.zip",
+  "zipBytes": 3636274,
+  "zipSha256": "aee01d48cfcf62e5b3959049cb783596c9313f9b73633ff4e1182adf95d8a6fe",
+  "poster": "styles/ohra/reel.jpg",
+  "posterSha256": "270d88817c13a137480b5089fedeadd50cf41c33365707efea02416fc896d5d3",
+  "video": "styles/ohra/reel.mp4",
+  "videoBytes": 340545,
+  "videoSha256": "f82cc6c2538b0d5beabc06eedab94864fa42e1be8d4a1771f15a3ddc1eb1dc6f"
+}

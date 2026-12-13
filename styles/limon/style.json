@@ -1,0 +1,23 @@
+{
+  "id": "limon",
+  "name": "Glow",
+  "cat": "camera",
+  "order": 1,
+  "starter": true,
+  "version": "2.0",
+  "desc": "Подписи копятся по слову, лимонные акценты, композиции, бумажные листы и плашка в конце.",
+  "apps": [
+    "Antigravity",
+    "Claude",
+    "Codex"
+  ],
+  "phrase": "Смонтируй это видео в стиле Glow",
+  "zip": "styles/limon/style.zip",
+  "zipBytes": 601942,
+  "zipSha256": "81cda13aa46abcd6947cfedfbdf8d5779fb2f6f25051b273bd1cde67f7597b25",
+  "poster": "styles/limon/reel.jpg",
+  "posterSha256": "a6c70d395c63df88718c170a5baa35e729125edc3679bd301e642641ab54b339",
+  "video": "styles/limon/reel.mp4",
+  "videoBytes": 565493,
+  "videoSha256": "33514c0093e89de0de778e484100825d1124856b9304ca636afc4f7d3649bfd4"
+}

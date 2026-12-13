@@ -1,0 +1,22 @@
+{
+  "id": "velvet",
+  "name": "Velvet",
+  "cat": "voice",
+  "order": 11,
+  "starter": false,
+  "version": "2.0",
+  "desc": "Тёмно-винный дорогой стиль без склеек: стеклянная карточка, 3D-детали и пропись на белой плашке.",
+  "apps": [
+    "Antigravity",
+    "Claude"
+  ],
+  "phrase": "Собери ролик из этой озвучки в стиле Velvet",
+  "zip": "styles/velvet/style.zip",
+  "zipBytes": 1016811,
+  "zipSha256": "b81987efc935454e81ce567389a727f4e5d1acd0c3bbf8899f64179266ad705e",
+  "poster": "styles/velvet/reel.jpg",
+  "posterSha256": "b607170d2f10ed5d533b4bbc364f35c723370a5e7128a4163f2cd7134aa5e1e8",
+  "video": "styles/velvet/reel.mp4",
+  "videoBytes": 506730,
+  "videoSha256": "dedd4327fc9b0f480a78644d987809aca8fe224180372483f9e7c373e2880244"
+}

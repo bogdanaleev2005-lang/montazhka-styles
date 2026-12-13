@@ -1,0 +1,23 @@
+{
+  "id": "split",
+  "name": "Сплит",
+  "cat": "camera",
+  "order": 8,
+  "starter": false,
+  "version": "2.0",
+  "desc": "Экран пополам: спикер сверху, снизу тонкая авторская моушн-графика вместо скучных стоков.",
+  "apps": [
+    "Antigravity",
+    "Claude",
+    "Codex"
+  ],
+  "phrase": "Смонтируй это видео в стиле Сплит",
+  "zip": "styles/split/style.zip",
+  "zipBytes": 10891272,
+  "zipSha256": "99bf76d06b129252a91b59de8a571b80768b40d497c54cfe51c5b845887b0a1d",
+  "poster": "styles/split/reel.jpg",
+  "posterSha256": "dae28dcd634e4524aeb2ccd600e7e464ab2a6e283ecb03a6ac61f9a3bd4b6e88",
+  "video": "styles/split/reel.mp4",
+  "videoBytes": 476196,
+  "videoSha256": "e081e56dfa81a73cfc8df7858ec9f1516e9518a4f8f636a96a9e9c62c63d3f7e"
+}
