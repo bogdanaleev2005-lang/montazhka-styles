@@ -1,0 +1,22 @@
+{
+  "id": "obsidian",
+  "name": "Обсидиан",
+  "cat": "camera",
+  "order": 5,
+  "starter": false,
+  "version": "2.0",
+  "desc": "Полный кадр без шва, дорогая чёрно-белая моушн-графика с нуля и тёмный рэп-бит.",
+  "apps": [
+    "Antigravity",
+    "Claude"
+  ],
+  "phrase": "Смонтируй это видео в стиле Обсидиан",
+  "zip": "styles/obsidian/style.zip",
+  "zipBytes": 42664418,
+  "zipSha256": "5c8b9b9612f9f3eb5162b7131f4497b7ade4000f189007764fa43210c5c6a4b1",
+  "poster": "styles/obsidian/reel.jpg",
+  "posterSha256": "09f667732fab8ae39bc278107694c44215fe1506bf593cf0ac1d5cf0b5a8a697",
+  "video": "styles/obsidian/reel.mp4",
+  "videoBytes": 582791,
+  "videoSha256": "137a04256f51a6cd8d3f9920633ea01c86a6054757dbbf8dc84c453af0ccb00f"
+}
