@@ -1,0 +1,23 @@
+{
+  "id": "minecraft",
+  "name": "Mine",
+  "cat": "camera",
+  "order": 3,
+  "starter": false,
+  "version": "2.0",
+  "desc": "Шрифт Майнкрафта, предметы из игры с попом, плашки достижений, пиксельные иконки и C418.",
+  "apps": [
+    "Antigravity",
+    "Claude",
+    "Codex"
+  ],
+  "phrase": "Смонтируй это видео в стиле Mine",
+  "zip": "styles/minecraft/style.zip",
+  "zipBytes": 32253112,
+  "zipSha256": "447476da8bc60605b81e65ac6aa5ed98ad3332922cd947f9ec98ca1ead2a7bde",
+  "poster": "styles/minecraft/reel.jpg",
+  "posterSha256": "00423d73d620f9b5468836e729a72c85526d4454a974bc90d3e730c195d34ac0",
+  "video": "styles/minecraft/reel.mp4",
+  "videoBytes": 534377,
+  "videoSha256": "743fe4140c770dc3c8bf465aef669cfbb89d68e923ab327b75402457bd87cff4"
+}
